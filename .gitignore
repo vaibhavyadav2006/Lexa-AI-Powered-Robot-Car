@@ -1,1 +1,73 @@
 
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+secrets.py
+config.local.py
+
+# Temporary Audio Files
+audio_*.wav
+tts_*.wav
+
+# Python Cache and Testing
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# ESP32 / Arduino
+# ==============================
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.a
+*.d
+
+# Arduino Build Files
+build/
+cmake-build-*/
+
+# Local Credentials and Configuration
+secrets.h
+config.h
+credentials.h
+
+# ==============================
+# IDE and Editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo/
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Logs and Temporary Files
+# ==============================
+*.log
+*.tmp
+*.bak
+*.orig
+
