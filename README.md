@@ -166,7 +166,7 @@ Lexa-AI-Robot-Car/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Lexa-AI-Robot-Car.git
+git clone https://github.com/vaibhavyadav2006/Lexa-AI-Robot-Car.git
 cd Lexa-AI-Robot-Car
 ```
 
